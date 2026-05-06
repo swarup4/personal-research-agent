@@ -1,6 +1,4 @@
 """FastAPI entry point. Mirrors main.py's sys.path trick so src/ imports resolve."""
-from __future__ import annotations
-
 import sys
 import warnings
 from contextlib import asynccontextmanager

@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.state import CompiledStateGraph
 from langgraph.prebuilt import ToolNode
@@ -18,7 +16,7 @@ async def build_graph() -> CompiledStateGraph:
     """
     tools = await load_mcp_tools()
 
-    graph: StateGraph = StateGraph(ResearchState)
+    graph = StateGraph(ResearchState)
     graph.add_node("researcher", researcher_node)
     graph.add_node("tools", ToolNode(tools))
     graph.add_node("summarise", summariser_node)

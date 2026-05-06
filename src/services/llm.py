@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from langchain_core.language_models import BaseChatModel
 from langchain_openai import AzureChatOpenAI
 

@@ -1,6 +1,4 @@
 """CLI entry point. Adds src/ to sys.path so the flat layout imports cleanly."""
-from __future__ import annotations
-
 import sys
 import warnings
 
