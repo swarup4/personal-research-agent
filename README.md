@@ -58,7 +58,7 @@ The MCP subprocesses are spawned once per Python process and reused across reque
 
 ```bash
 # 1. clone
-git clone <your-repo-url> personal-research-agent
+git clone https://github.com/swarup4/personal-research-agent.git
 cd personal-research-agent
 
 # 2. install dependencies (creates .venv automatically)
